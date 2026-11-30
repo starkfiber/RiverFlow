@@ -2,6 +2,19 @@
 
 Historical experiments retain their original measurement scope. This page is a record, not a list of stable release guarantees. Start with the [current project overview](../README.md) or [capability map](CAPABILITY-MAP.md).
 
+## Application, SDK, and developer milestones
+
+| Milestone | Evidence |
+| --- | --- |
+| SDK packages and native diagnostics, source candidate 0.50 | [Versioned imports, construction attempts, and output faults](SDK-PACKAGES-0.50.md) · [Passage Desk](../examples/passage-desk/README.md) |
+| Application epochs, source candidate 0.49 | [Document and Sensor Audit, ownership correction, and native measurements](APPLICATION-EPOCHS-0.49.md) |
+| Developer loop 0.48 | [Repeat builds, source diagnostics, and native controls](DEVELOPER-LOOP-0.48.md) |
+| Application SDK 0.47 | [Bounded application comparisons and retained failures](APP-EFFORT-0.47.md) |
+| Application foundations 0.45 and 0.46 | [Typed Booking](TYPED-BOOKING-0.45.md) · [Owned rows](OWNED-ROWS-0.46.md) |
+| Workbench 0.38 and Documents 0.37 | [Workbench and Studio](BOOKING-STUDIO.md) · [Documents](../examples/documents/README.md) |
+| ESP32-C3 development 0.36 | [Emulated interrupt qualification and physical-board limits](ESP32C3-INTERRUPTS-0.36.md) |
+| Developer learning and editors | [First Learning Edition](../book/learning-edition-1/README.md) · [VS Code support](../editors/vscode/README.md) · [Number Lab](../examples/number-lab-web/README.md) |
+
 ## Native memory research update: 0.25 source candidate
 
 Bulk zeroing, vector byte conversion, two-span SHA chaining and guarded scalar frame omission are implemented and tested. In the measured 64-byte repeated-hash task, median time fell from 1.103 to 0.666 ms; specialised ARM C took 0.627 ms. The whole project-file workload did not show a reliable improvement. One Mac, finite tests, stable downloads unchanged.
