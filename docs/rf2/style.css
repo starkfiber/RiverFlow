@@ -253,3 +253,28 @@ html { scroll-padding-top: 116px; }
 
 /* Actual editable learning workspace entrance. */
 .playground-invite{display:grid;grid-template-columns:1fr 1fr;gap:70px;padding-block:60px;border-block:1px solid var(--line);margin-block:35px 25px}.playground-invite h2{font-size:52px;letter-spacing:-2px;line-height:1.1}.playground-invite>div>p:not(.eyebrow){max-width:530px;color:var(--muted);font-size:16px}.playground-features{display:grid;gap:20px}.playground-features article{border-top:1px solid var(--line);padding:14px 0 0 42px;position:relative}.playground-features article>span{position:absolute;left:0;top:19px;font:11px var(--mono);color:var(--accent)}.playground-features h3{font-size:18px;margin-bottom:6px}.playground-features p{font-size:13px;color:var(--muted);margin:0}@media(max-width:760px){.playground-invite{grid-template-columns:1fr;gap:30px;padding-block:40px}.playground-invite h2{font-size:40px}.playground-invite .button{font-size:13px}}
+
+/* The project map shares the existing Pages theme and responsive layout. */
+.project-routes, .project-areas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 20px; }
+.project-routes article, .project-areas article { padding: 20px; border: 1px solid var(--line); border-radius: 7px; min-width: 0; }
+.project-routes h3, .project-areas h3 { font-size: 20px; margin: 0 0 12px; }
+.project-routes p, .project-direction p { color: var(--muted); font-size: 14px; margin-bottom: 0; }
+.project-steps { display: flex; flex-wrap: wrap; gap: 5px; padding: 0; margin: 0 0 14px; list-style: none; }
+.project-steps li { border: 1px solid var(--line); border-radius: 4px; padding: 3px 8px; font-size: 12px; }
+.project-steps li + li::before { content: "→ "; }
+.project-direction { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; border-top: 1px solid var(--line); padding: 17px 0 0; }
+.project-direction h3 { margin: 0 0 5px; }
+.project-areas ul { list-style: none; padding: 0; margin: 0; }
+.project-areas li { padding: 5px 0; border-top: 1px solid var(--line); margin: 0; }
+.project-areas small { display: block; color: var(--muted); }
+.project-areas h3 span { display: block; font-size: 11px; color: var(--muted); letter-spacing: normal; }
+#closeout .project-routes p { margin-bottom: 10px; }
+@media(max-width: 600px) {
+  .project-routes { grid-template-columns: 1fr; }
+  .project-routes article, .project-areas article { padding: 14px; }
+}
+@media(max-width: 1100px) {
+  .project-landing > .header { flex-wrap: wrap; gap: 6px 16px; min-height: 0; padding-block: 10px; }
+  .project-landing .header nav { order: 3; flex: 1 0 100%; flex-wrap: wrap; justify-content: flex-start; gap: 0 16px; }
+  .project-landing .header-end { margin-left: auto; }
+}

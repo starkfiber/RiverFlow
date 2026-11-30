@@ -16,6 +16,17 @@ Independent developer controllers -> native executables -> retained receipts
 
 The compiler and MCP runtime are separate execution routes. Never expose the trusted systems compiler through the bounded Core endpoint.
 
+## Four-category map
+
+| Category | What it owns | Where to work in this checkout |
+| --- | --- | --- |
+| **Toolchain** | Language, bytecode, runtime, native targets, and instruction encoding | [Native compiler](../native/compiler/README.md), [bounded Core](NATIVE-CORE.md), [native and bytecode targets](RF2-EVERYWHERE.md#present-target-matrix), and [SDK](../sdk/README.md) |
+| **Systems** | Compute, RAM, Storage, and Net | [Platform research](RF2-PLATFORM-RESEARCH.md), with hypotheses and implementation candidates under `experiments/` |
+| **Products** | Developer tools and runnable applications | [Examples](../examples/README.md), [Studio](BOOKING-STUDIO.md), [editor support](../editors/vscode/README.md), and [selectable packages](START-HERE.md#choose-a-package) |
+| **Lab** | Experiments, qualification, replay, and visualization | [Tests](../tests/README.md), [developer tools](../tools/README.md), and versioned [engineering history](RESEARCH-HISTORY.md) |
+
+The [scope and closeout map](RF2-CLOSEOUT.md) lists all thirteen areas and their remaining acceptance conditions. Categories show ownership. Directory names show how the source is built and packaged. Choose one primary owner for each change. A compiler encoder belongs in Toolchain, a workload speed comparison belongs in Systems, and its qualification tools belong in Lab. Link the related work by its report and source identity.
+
 ## Source ownership
 
 | Area | Entry point | Responsibility |
@@ -45,11 +56,11 @@ Paths in this table are relative to the repository root. The runtime build scrip
 5. For compiler changes, run `tests/standalone/compiler_verify.py` with `RF2_BOOTSTRAP_COMPILER` set to a qualified prior generator. Require fixed-point and independent reference agreement.
 6. Keep raw failures and receipts under ignored `artifacts/` or `output/`; publish reviewed non-secret summary receipts under `docs/`.
 
-Generated `docs/book/` mirrors `site/book/`; its source is `book/RiverFlow-First-Edition.md`. The learning edition source is `book/learning-edition-1/README.md`; `tools/book/build-learning.mjs` emits its local HTML and both `docs/learn/` and `site/learn/` mirrors. Edit the source and appropriate generator when book work is requested; do not hand-edit generated HTML. GitHub Pages uses `docs/`. ThesisPro projects and private papers are outside this software checkout and are not release inputs.
+Generated `docs/book/` mirrors `site/book/`; its source is `book/RiverFlow-First-Edition.md`. The learning edition source is `book/learning-edition-1/README.md`; `tools/book/build-learning.mjs` emits its local HTML and both `docs/learn/` and `site/learn/` mirrors. Edit the source and appropriate generator when book work is requested; do not hand-edit generated HTML. GitHub Pages serves `docs/`. The current landing page and public status live under `docs/rf2/` alongside the Academy, playground, and downloads. ThesisPro projects and private papers are outside this software checkout and are not release inputs.
 
 ## Repository organization decisions
 
-The landing page routes users by task. Historical release narratives live in RESEARCH-HISTORY.md. CODEBASE.md owns the architecture map; native/compiler/README.md owns compiler internals; tools/README.md and tests/README.md explain development routes. Public file paths and frozen receipts remain in place so previous reproductions continue to work. No source was moved solely to change GitHub's language chart.
+The landing page routes users by task. Historical release narratives live in RESEARCH-HISTORY.md. CODEBASE.md owns the architecture map; native/compiler/README.md owns compiler internals; tools/README.md and tests/README.md explain development routes. Public file paths and frozen receipts remain in place so previous reproductions continue to work. The source inventory records the actual implementation and development languages.
 
 ## Where files belong
 
