@@ -1,6 +1,6 @@
 # Contributing to RiverFlow
 
-Start with [the codebase map](docs/CODEBASE.md), [platform direction](docs/RF2-EVERYWHERE.md) and [example catalogue](examples/README.md). Choose a bounded capability or reproduced defect; describe the expected result, target and failure behavior before implementation.
+Start with [the codebase map](docs/CODEBASE.md), [platform direction](docs/RF2-EVERYWHERE.md) and [example catalogue](examples/README.md). Choose a bounded capability or reproduced defect. Give it one primary owner from the four-category map and describe the expected result, target, and failure behavior before implementation.
 
 ## Change checklist
 
