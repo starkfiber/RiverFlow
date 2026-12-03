@@ -4,16 +4,24 @@ EngineX is RiverFlow’s native graphics, simulation and scene-authoring project
 
 **Status as of 3 December 2026.** Engineering preview on Apple Silicon macOS. This page records the EngineX work qualified in the Skywater project. The public RiverFlow packages contain the language and compiler tools. [RiverFlow package choices](START-HERE.md#choose-a-package)
 
+Game Studio is the public home of RF² EngineX and the RF² Studio authoring preview. [Game Studio](https://starkfiber.my/gamestudio)
+
 ## From project to playable scene
 
 | Task | Demonstrated workflow |
 | --- | --- |
 | Create | Studio edits the Harbour sample, saves and reopens its project, and exports a `.rf2scene` bundle. Camera shots support editable keyframes, preview and short draft movie export. |
 | Explore | The standalone Scene Viewer opens exported scenes and lets the creator fly a keyboard-and-mouse camera. It reproduced the edited Harbour still and rejected malformed scene bundles in qualification. |
-| Play | Skywater opens to a native Flight Deck. **Fly Voyage** starts free flight across Harbour, Abyss and orbit. The in-flight HUD shows heading, speed, altitude or depth, and boost charge. Pause offers keyboard help, sound control, continuation of the current flight and a fresh start. |
+| Play | Skywater 0.8 opens one native Flight Deck for Voyage, The Sixth Light, Breakwater and Grand Tour. **Fly Voyage** starts free flight across Harbour, Abyss and orbit. The in-flight HUD shows heading, speed, altitude or depth, and boost charge. Pause offers keyboard help, sound control, continuation of the current flight and a fresh start. |
 | Tune | A native CLI and a local MCP server make the same validated `.rf2fx` effect profiles. The Voyage capture path applies water roughness, sunlight intensity and cloud drift to a fixed route state so the same shot can be compared after an edit. |
 
-The Mac desktop check exercised the Flight Deck, Voyage HUD, pause controls, keyboard help, sound toggle and current-session continuation. Voyage shows moving cloud reflections, the ferry wake, and dive and resurfacing effects driven by water-surface crossings. The Abyss Array backdrop uses the same distant haze colour as the water and seafloor, removing dark horizon bands in the matched replay. A separate earlier candidate completed Breakwater and retained a local score.
+The Mac desktop check exercised the Flight Deck, Voyage HUD, pause controls, keyboard help, sound toggle and current-session continuation. Voyage shows moving cloud reflections, the ferry wake, and dive and resurfacing effects driven by water-surface crossings. The Abyss Array backdrop uses the same distant haze colour as the water and seafloor, removing dark horizon bands in the matched replay.
+
+## Skywater 0.8 on the M5 desktop
+
+Desktop tests saved mid-race, quit and relaunched Skywater, and finished Breakwater and all three Grand Tour legs. In The Sixth Light, a relaunch restored the selected waypoint. A second desktop test completed the first survey from a prepared checkpoint and restored survey progress after relaunch. Fixture-seeded native replays exercised both the Broadcast and Archive endings.
+
+Voyage and The Sixth Light use Metal. Breakwater and Grand Tour use the native RF² software renderer. The 0.8 qualification covers gameplay and persistence. GPU race parity and displayed frame pacing remain open for this build.
 
 ## How it runs
 
@@ -31,7 +39,7 @@ The Scene Viewer has its own successful display result. It presented all 600 fra
 
 ## Release work
 
-- Bring races, story and tournament into the same native Flight Deck as free flight. Add and qualify on-disk saves and resume after relaunch for each mode.
+- Complete both Sixth Light endings in continuous desktop playthroughs. Qualify GPU race rendering against the current software renderer.
 - Check the same waterways across chase and cockpit views, including steering cues, wake, splash, water shedding and the move into orbit. Use identical flight states when evaluating a rendering edit.
 - Rerun matched sound-on flights against the display gate and verify a fresh extraction of the signed build before release.
 - Run Studio’s edit, play, export and verification loop on a second independently authored project. Track non-Metal backends under their own runtime and packaging qualifications.
