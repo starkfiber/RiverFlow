@@ -16,6 +16,7 @@ Created by **Ilangkhumanan Thirunavokkarasu** · Published by **SFE** · [MIT li
 | Learn the language | [RiverFlow From Zero](book/learning-edition-1/README.md) · [Runnable examples](examples/README.md) |
 | Try a native app | [Document workspace](examples/documents/README.md) · [Booking and Studio](docs/BOOKING-STUDIO.md) · [Number Lab](examples/number-lab-web/README.md) |
 | Connect an AI host | [Native MCP setup](docs/START-HERE.md#connect-an-ai-host) |
+| Follow RiverFlow’s game and 3D authoring work | [RF² EngineX](docs/ENGINEX.md) |
 | Change the compiler or runtime | [Codebase map](docs/CODEBASE.md) · [Native compiler](native/compiler/README.md) · [Verification](tests/README.md) |
 
 ## How RiverFlow is organized

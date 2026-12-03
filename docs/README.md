@@ -14,6 +14,7 @@
 | Understand current limits | [Capability map](CAPABILITY-MAP.md) · [package choices](START-HERE.md#choose-a-package) |
 | Resume delivery work | [Scope and closeout](RF2-CLOSEOUT.md) · [Progress](PROGRESS.md) · [project continuity](PROJECT-CONTINUITY.md) · [owned function evidence](OWNED-FUNCTIONS-0.43.md) · [nested values and rows](NESTED-OWNERS-0.44.md) |
 | Follow the platform ambition | [RF2 everywhere](RF2-EVERYWHERE.md) · [evolution specification](RF2-EVOLUTION.md) |
+| Follow the graphics, game runtime and scene authoring work | [RF² EngineX](ENGINEX.md) |
 | Work on the implementation | [Codebase map](CODEBASE.md) · [compiler](../native/compiler/README.md) |
 | Connect an AI host | [Native MCP setup](START-HERE.md#connect-an-ai-host) · [tool contracts](../plugin/skills/rf2/SKILL.md) |
 | Evaluate research and comparisons | [Latest owned-row candidate](OWNED-ROWS-0.46.md) · [platform research](RF2-PLATFORM-RESEARCH.md) · [measurement tools](../tools/README.md) |
